@@ -1,2 +1,2 @@
 # vimo-aixz.github.io
-A repository for another GitHub page.
+Another blog on mathematics, general knowledge, and social criticism. 
