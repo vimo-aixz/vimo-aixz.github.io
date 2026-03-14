@@ -1,0 +1,18 @@
+title: CnC
+description: Un blog más de cultura general y sociedad... pero con matemáticas.
+author: Victor Hugo Mendez Oliveros
+url: https://vimo-aixz.github.io
+
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  block_attributes: true
+  parse_block_html: true
+
+collections:
+  reading:
+    output: false
+
+plugins:
+  - jekyll-feed

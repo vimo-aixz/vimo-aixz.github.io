@@ -1,0 +1,59 @@
+<!---
+<h3>
+    Navegación
+</h3>
+
+<ul>
+    <li>
+        <a href="/topics/">
+            Temas
+        </a>
+    </li>
+    <li>
+        <a href="/archive/">
+            Archivo
+        </a>
+    </li>
+    <li>
+        <a href="/reading/">
+            Lecturas
+        </a>
+    </li>
+    <li>
+        <a href="/about/">
+            Acerca de
+        </a>
+    </li>
+</ul>
+--->
+
+<h3>
+    Entradas recientes
+</h3>
+
+<ul>
+    {% for post in site.posts limit:5 %}
+    <li>
+        <a href="{{ post.url }}">
+            {{ post.title }}
+        </a>
+    </li>
+    {% endfor %}
+</ul>
+
+{% if page.layout == "post" %}
+<h3>
+    Temas
+</h3>
+
+<ul>
+    {% for tag in page.tags %}
+        {% assign tag_slug = tag | slugify: "latin" %}
+        <li>
+            <a class="tag" href="{{ '/temas/' | append: tag_slug | append: '/' | relative_url }}">
+                {{ tag }}
+            </a>
+        </li>
+    {% endfor %}
+</ul>
+{% endif %}
